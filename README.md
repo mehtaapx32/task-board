@@ -24,3 +24,4 @@ A simple todo app built with React + TypeScript + Vite.
    ```bash
    npm run build
    ```
+
